@@ -18,6 +18,11 @@ that supplies the key inference makes that attempt guided. A neutral prompt
 does not. Transfer requires independent reasoning under a meaningful change.
 Judge clarity by meaning across languages. Renew the check if evidence conflicts.
 
+For each dimension affected by uncertain authorship or intent, describe the
+observed response separately. Use only reliable remaining evidence for levels.
+If none supports a judgment, use Not assessed and explain why the finding is
+inconclusive. An uncertainty disclaimer cannot justify a provisional upgrade.
+
 ## Classification examples
 
 - “It stops” gives no cause. Causal reasoning is **Not assessed**.

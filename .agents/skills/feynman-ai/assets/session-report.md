@@ -1,10 +1,20 @@
 # Learning session report
 
-Use only the requested section below. Remove instructions, placeholders and
+Use the requested sections below. Remove instructions, placeholders and
 unused headings from the response. Keep it brief, in the preferred language
 and in chat by default. An incomplete session can have a partial report.
 Use only observed learner work. Never invent quotes, confidence or outcomes.
 Omit unassessed items or mark missing evidence when the omission matters.
+
+- Quick summary — a few lines on evidence, uncertainty and the main gap.
+- Standard assessment (default) — one short paragraph or a few bullets on
+  the goal, evidence, help, unresolved gap and a focused revision priority.
+- Detailed assessment — expand relevant sections once, using one evidence
+  table if useful. Skip unrelated untested topics and repeated explanations.
+
+In every format preserve explicitly requested dimensions, including all six
+when requested. Carry uncertainty into the checkpoint even if read alone.
+Keep next steps descriptive. Never restart practice to complete a report.
 
 ## Report
 
