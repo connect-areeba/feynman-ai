@@ -2,87 +2,174 @@
 
 **Learn by teaching.**
 
-Feynman AI is an open-source Agent Skill for learners who want to explain a concept, find gaps in their reasoning and try what they know on a fresh problem.
+*Can you explain what you think you know?*
 
-**Status — Phase 6C, v0.1.0 beta candidate.** The [skill](.agents/skills/feynman-ai/SKILL.md) has limited Codex runtime evidence. Google Antigravity remains unverified.
+![Stage](https://img.shields.io/badge/stage-beta_candidate-8250df)
+![License](https://img.shields.io/badge/license-MIT-18794e)
+![Languages](https://img.shields.io/badge/practice-English_%2B_Roman_Urdu-0969da)
 
-In the tested Codex CLI environment, process provisioning blocked resource reads.
-All three files were readable directly in Codex desktop. Automatic loading
-remains unverified. Without the rubric, expect qualitative feedback only.
+Feynman AI is an Agent Skill that checks the reasoning behind your answers.
+Explain a concept in your own words, get one focused question at a time and
+try the idea in a new situation. It works inside a compatible AI assistant.
 
-## Why teach it back?
+[Install](docs/installation.md) · [Explore an example](examples/cpp-pointers.md) · [Review the evidence](evals/evaluation-results.md) · [Beta notes](docs/releases/v0.1.0-beta.md)
 
-A student might recite “a pointer stores an address” and still expect changing the pointer to change the original variable. A prediction about a few lines of unfamiliar code can reveal that gap.
+> **Illustrative conversation · C++**
+>
+> **Learner** — With two `int` operands, `5 / 2` gives `2` because C++ rounds to the nearest even number.
+>
+> **Tutor** — You got `2` right. The rounding rule needs another look. What would that rule predict for `7 / 2`?
+>
+> **Learner** — It would give `4`, but my program prints `3`.
+>
+> **Tutor** — That difference is the clue. Integer division discards the fractional part, so `3.5` becomes `3`. Your first example happened to fit both rules.
 
-The goal is to turn an existing AI assistant into a learning partner that listens to the learner’s explanation, focuses on one misconception at a time and asks for evidence that the idea now makes sense.
+## Why Feynman AI exists
 
-## The five-stage method
+A correct prediction can hide a faulty rule. Teaching the idea back makes the
+rule visible. A small change to the example gives you a way to test it.
 
-1. **Identify.** Agree on a topic, prior knowledge, learning objective and depth.
-2. **Explain.** Invite the learner to teach a beginner in their own words.
-3. **Identify gaps.** Look for missing reasoning, unexplained terms and contradictions.
-4. **Revisit and refine.** Use a targeted question, a hint or a focused example to address the most important gap.
-5. **Simplify and teach again.** Rebuild the explanation and apply it in a new situation.
+## Key features
 
-```mermaid
-flowchart TD
-    A[1. Identify the goal] --> B[2. Explain in your own words]
-    B --> C[3. Identify gaps]
-    C -->|Gap found| D[4. Revisit and refine]
-    D --> B
-    C -->|Ready to apply| E[5. Simplify and teach again]
-    E --> F{Can the learner apply the idea independently?}
-    F -->|Needs support| D
-    F -->|Yes| G[Summarize evidence and next steps]
+- Practise in English, Roman Urdu or a mix while keeping code intact.
+- Start with a short explanation or bring your own attempt.
+- Get progressively stronger hints, ask for a direct answer or stop immediately.
+- Track which corrections you explained yourself and where you needed help.
+
+## Installation
+
+With a local copy of the repository, open its root in Codex. The
+[skill folder](.agents/skills/feynman-ai/SKILL.md) is already in place.
+In Codex CLI or the IDE extension, type `$` to select the skill.
+See [OpenAI's skills guide](https://developers.openai.com/codex/skills/).
+
+For an existing project or personal installation, follow the
+[PowerShell and macOS/Linux instructions](docs/installation.md).
+They include update and removal steps. The skill adds no runtime dependencies.
+
+## Quick start
+
+**English**
+
+```text
+$feynman-ai Quick check. I think every recursive function stops
+as long as it has a base case. Test my reasoning.
 ```
 
-The instructions let learners ask for a direct explanation or stop at any stage.
+**Roman Urdu**
 
-Choose a quick check for one claim, standard practice (the default) for one mechanism and a fresh application, or a deep dive for a wider goal. After an initial mistake, expect a targeted hint when useful. Further exercises are optional once the goal is met.
+```text
+$feynman-ai Binary search ki meri samajh check karo.
+Roman Urdu mein aik waqt mein aik sawal poochna.
+```
 
-## Core instructions
+<details>
+<summary>Illustrative Roman Urdu conversation</summary>
 
-- **English and Roman Urdu from the start.** Learners can mix languages while keeping technical terms and code intact.
-- **Guided practice.** One question at a time, beginner introductions, progressive hints, simple analogies and adaptive difficulty for technical and everyday topics.
-- **Misconception tracking.** Revisit conflicting evidence. Scripted or assisted answers can illustrate a result while leaving independent understanding uncertain.
+**Learner** — Mujhe lagta hai binary search har list mein kaam karti hai.
 
-## Optional learning tools
+**Tutor** — List `[8, 2, 5, 1, 9]` mein beech ka number `5` hai. Agar `8` dhoondte waqt sirf daayi taraf dekho, toh kya hoga?
 
-- **[Evidence rubric](.agents/skills/feynman-ai/references/assessment-rubric.md).** Review six dimensions separately using specific learner responses, without a combined score.
-- **Confidence reflection.** Compare before and after self-assessments separately from evidence of understanding.
-- **[Challenge mode](.agents/skills/feynman-ai/references/teaching-strategies.md).** Opt in to diagnose one clearly labelled error. Normal practice includes a correction and a fresh example. A stop ends the exercise immediately.
-- **[Reports and checkpoints](.agents/skills/feynman-ai/assets/session-report.md).** Choose a quick summary, concise standard assessment (default) or detailed assessment. Portable checkpoints preserve evidence limits. Restored claims need fresh evidence. Saving data requires explicit permission.
+**Learner** — `8` toh baayi taraf hai. Woh miss ho jayega.
 
-## Explore the project
+**Tutor** — Haan. Yahan list sorted nahi thi, is liye beech ka number dekh kar aadhi list chhorna sahi nahi tha.
 
-Start with [five personal Codex trials](evals/manual-testing.md) if you want to practise before reading the examples.
+[Read a longer Roman Urdu example](examples/binary-search-roman-urdu.md)
 
-These nine dialogues are fictional teaching examples.
+</details>
 
-- Follow a misconception through [C++ pointers](examples/cpp-pointers.md), [recursion](examples/recursion.md) or [binary search in Roman Urdu](examples/binary-search-roman-urdu.md).
-- Start from scratch with [photosynthesis](examples/photosynthesis.md) or apply a rule to [everyday queues](examples/everyday-concept.md).
-- Explore [challenge mode](examples/challenge-mode.md), [confidence reflection](examples/confidence-reflection.md), a [partial report](examples/session-report.md) and [checkpoint resumption](examples/checkpoint-resumption.md).
+## Five-stage learning workflow
 
-The [evaluation guide](evals/README.md) covers [44 scenarios](evals/scenarios.md). [Recorded observations](evals/evaluation-results.md) cover seven original cases and four additional variants across revisions. The latest fallback clarification has only been reviewed statically. The owner-reported manual session is separate from those counts.
+1. **Identify** one learning goal.
+2. **Explain** the idea in your own words.
+3. **Find the gap** by checking a prediction or its cause.
+4. **Refine** the explanation with as much help as needed.
+5. **Teach again** and apply the idea to a fresh case.
 
-## Development roadmap
+The tutor can skip steps you have already shown.
 
-| Phase | Milestone | Status |
-| --- | --- | --- |
-| 1 | Research and architecture | Approved |
-| 2 | Repository foundation | Approved |
-| 3 | Core teaching workflow | Approved |
-| 4 | Teaching strategies, assessment and reports | Approved |
-| 5 | Examples and behavioural evaluations | Approved |
-| 6 | Cross-agent testing | Targeted verification complete, broader testing open |
-| 7 | Release preparation | Planned |
+## Teaching modes
 
-See the [development plan](PLAN.md) for acceptance criteria and progress.
+| Choose | For |
+| --- | --- |
+| Quick check | One claim or prediction |
+| Standard practice (default) | One mechanism and a fresh application |
+| Deep dive | A wider question with a boundary case or variation |
+
+[Challenge mode](examples/challenge-mode.md) is opt-in. The tutor labels a
+deliberate mistake before presenting it. Stopping ends the exercise immediately.
+
+## Assessment methodology
+
+The [evidence rubric](.agents/skills/feynman-ai/references/assessment-rubric.md)
+looks at accuracy, causal reasoning, clarity, independent application,
+recognition of limits and misconception correction. Each judgment needs
+evidence. Confidence is optional. There is no combined mastery score.
+
+## Session reports and checkpoints
+
+Ask for a quick summary, a standard assessment or a detailed report.
+A [portable checkpoint](examples/checkpoint-resumption.md) carries the goal,
+evidence, assistance and open gaps into another chat. Copied or scripted
+answers leave independent understanding uncertain.
+
+<details>
+<summary>Example request to finish a session</summary>
+
+```text
+End here. Give me a short assessment and a checkpoint in chat.
+Separate what I explained independently from what needed hints.
+```
+
+</details>
+
+## Architecture
+
+One Markdown entry file links to two references and a report template.
+The host supplies the model and conversation context.
+[Explore the architecture](docs/architecture.md).
+
+## Evaluation methodology and results
+
+The [suite](evals/scenarios.md) contains **44 authored scenarios**. Across
+revisions, seven original cases and four additional variants ran in Codex.
+The other 33 have no runtime attempt. These counts describe coverage only.
+
+[Recorded results](evals/evaluation-results.md) separate runtime evidence,
+owner-reported observations and structural checks. The [examples](examples/recursion.md)
+are fictional. Learning outcomes have not been measured.
+
+## Compatibility
+
+| Host | Evidence |
+| --- | --- |
+| Codex CLI | Selected runtime sessions. Resource reads blocked in the tested environment. |
+| Codex desktop | Owner-reported practice and direct maintainer reads of all three resources. |
+| Google Antigravity App | [Documented installation path](https://antigravity.google/docs/skills/). Project compatibility unverified. |
+
+## Privacy
+
+The skill keeps learning details in the conversation by default and requires
+permission for a specific export. Your host controls retention and logging.
+Use invented examples in public reports.
+
+## Known limitations
+
+Responses depend on the host model and available context. Automatic resource
+loading remains unverified. CLI process provisioning blocked the rubric read.
+The latest fallback change directs the tutor to give qualitative feedback
+when the rubric is missing. Its runtime retest is pending.
 
 ## Contributing
 
-Reviews of educational accuracy, realistic test cases and Roman Urdu phrasing are welcome. Read the [contribution guide](CONTRIBUTING.md) before sharing examples. Use fictional learner data.
+[Share a reproducible example](CONTRIBUTING.md), review a Roman Urdu exchange
+or check an explanation for technical accuracy.
 
 ## License
 
-Released under the [MIT license](LICENSE).
+[MIT](LICENSE) © 2026 connect-areeba.
+
+## Acknowledgements
+
+Inspired by the Feynman technique of learning through explanation.
+Packaged using the [Agent Skills specification](https://agentskills.io/specification).
