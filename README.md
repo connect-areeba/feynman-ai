@@ -2,9 +2,9 @@
 
 **Learn by teaching.**
 
-Feynman AI is a planned open-source Agent Skill for learners who want to explain a concept, find gaps in their reasoning and try what they know on a fresh problem.
+Feynman AI is an open-source Agent Skill for learners who want to explain a concept, find gaps in their reasoning and try what they know on a fresh problem.
 
-**Status — Phase 2, repository foundation.** The project has a development plan, contribution guidelines and an MIT license. There is no runnable skill yet. Codex and Google Antigravity are target hosts. Compatibility and learning outcomes remain untested.
+**Status — Phase 3, core instructions implemented.** The standalone [skill](.agents/skills/feynman-ai/SKILL.md) passed local structural checks and received a preliminary instructional review. Codex and Google Antigravity are target hosts. Compatibility and learning outcomes remain untested.
 
 ## Why teach it back?
 
@@ -12,7 +12,7 @@ A student might recite “a pointer stores an address” and still expect changi
 
 The goal is to turn an existing AI assistant into a learning partner that listens to the learner’s explanation, focuses on one misconception at a time and asks for evidence that the idea now makes sense.
 
-## The proposed five-stage method
+## The five-stage method
 
 1. **Identify.** Agree on a topic, prior knowledge, learning objective and depth.
 2. **Explain.** Invite the learner to teach a beginner in their own words.
@@ -32,24 +32,27 @@ flowchart TD
     F -->|Yes| G[Summarize evidence and next steps]
 ```
 
-Learners will be able to ask for a direct explanation or stop at any stage.
+The instructions let learners ask for a direct explanation or stop at any stage.
 
-## Planned features
+## Core instructions
 
 - **English and Roman Urdu from the start.** Learners can mix languages while keeping technical terms and code intact.
 - **Guided practice.** One question at a time, beginner introductions, progressive hints, simple analogies and adaptive difficulty for technical and everyday topics.
 - **Misconception tracking.** Connect an initial belief to its correction and a later example that shows what changed.
+
+## Planned features
+
 - **Optional confidence checks.** Compare before and after self-assessments separately from evidence of understanding.
 - **Challenge mode.** Ask learners to repair a clearly labelled flawed explanation, then explicitly resolve the error.
-- **Private session summaries.** Offer revision suggestions, Markdown reports and optional checkpoints. Saving session data will require permission.
+- **Reports and checkpoints.** Extend in-chat summaries with structured Markdown reports and optional checkpoints. Saving data requires explicit permission.
 
 ## Development roadmap
 
 | Phase | Milestone | Status |
 | --- | --- | --- |
 | 1 | Research and architecture | Approved |
-| 2 | Repository foundation | Prepared for review |
-| 3 | Core teaching workflow | Planned |
+| 2 | Repository foundation | Approved |
+| 3 | Core teaching workflow | Implemented, awaiting review |
 | 4 | Teaching strategies, assessment and reports | Planned |
 | 5 | Examples and behavioural evaluations | Planned |
 | 6 | Cross-agent testing | Planned |

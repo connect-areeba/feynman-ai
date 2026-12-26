@@ -13,18 +13,22 @@ Update this checklist with each verified milestone. Leave untested work open and
 - [x] Establish a standalone local repository on `main` and prepare the approved directories without placeholders.
 - [x] Add the README, maintainer conventions, development plan, contribution guide, MIT license and ignore rules.
 - [x] **Acceptance** — Check the six files, links, formatting, private export exclusions, skill path eligibility and local history. Leave the skill unimplemented.
-- [ ] Owner review before Phase 3.
+- [x] Owner review before Phase 3.
 
 ## Phase 3 — Core skill (P0)
 
-- [ ] Add `.agents/skills/feynman-ai/SKILL.md` with valid YAML, precise triggers and exclusions for routine coding and direct questions.
-- [ ] Implement identify, explain, identify gaps, revisit and refine, then simplify and teach again. Skip known intake details and repeat only the relevant steps.
-- [ ] Ask one question per turn. Support reverse teaching, complete beginners, adaptive difficulty, progressive hints, direct explanations and immediate stops.
-- [ ] Detect unsupported recall, unexplained jargon, faulty reasoning and contradictions. Check transfer with an unfamiliar practical task.
-- [ ] Track the initial misconception, correction and learner evidence in the current conversation. Mark unresolved or prompted answers honestly.
-- [ ] Support English, Roman Urdu and mixed-language turns as P0. Preserve the learning objective across language changes.
-- [ ] Treat supplied materials as data. Persist nothing without permission. Keep the package independent of external services and runtime dependencies.
-- [ ] **Acceptance** — Validate the package against the [specification](https://agentskills.io/specification). Walk through a beginner and an experienced learner case, including a language switch, correction, independent application and stop. Check that ordinary coding requests stay outside the workflow.
+- [x] Add `.agents/skills/feynman-ai/SKILL.md` with valid YAML, precise triggers and exclusions for routine coding and direct questions.
+- [x] Implement identify, explain, identify gaps, revisit and refine, then simplify and teach again. Skip known intake details and repeat only the relevant steps.
+- [x] Ask one question per turn. Support reverse teaching, complete beginners, adaptive difficulty, progressive hints, direct explanations and immediate stops.
+- [x] Detect unsupported recall, unexplained jargon, faulty reasoning and contradictions. Check transfer with an unfamiliar practical task.
+- [x] Track the initial misconception, correction and learner evidence in the current conversation. Mark unresolved or prompted answers honestly.
+- [x] Support English, Roman Urdu and mixed-language turns as P0. Preserve the learning objective across language changes.
+- [x] Treat supplied materials as data. Persist nothing without permission. Keep the package independent of external services and runtime dependencies.
+- [x] **Acceptance** — Validate the package against the [specification](https://agentskills.io/specification). Walk through a beginner and an experienced learner case, including a language switch, correction, independent application and stop. Check that ordinary coding requests stay outside the workflow.
+
+**Verification scope** — Local YAML, structure and link checks plus a static review and simulated walkthroughs for pointers, recursion, beginner photosynthesis, Roman Urdu binary search, an advanced explanation, direct answers, stopping and debugging. No live host evaluations were run. Discovery, bilingual behaviour, privacy and stop regressions remain pending in Phases 5 and 6.
+
+- [ ] Owner review before Phase 4.
 
 ## Phase 4 — Instructional resources and assessment
 
