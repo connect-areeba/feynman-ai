@@ -1,6 +1,8 @@
 # Contributing to Feynman AI
 
-Start with the [project overview](README.md) and [roadmap](PLAN.md). Phase 2 establishes the repository. Reviews of the learning design, terminology and evaluation cases are welcome. The teaching skill is still planned.
+Start with the [project overview](README.md) and [architecture](docs/architecture.md).
+Small fixes to examples, installation steps, bilingual phrasing and evaluation
+cases are welcome. The [roadmap](PLAN.md) tracks open verification work.
 
 ## Report a bug
 
@@ -16,7 +18,7 @@ Describe the learning problem, one realistic interaction and a way to tell wheth
 
 - Check definitions, code predictions and corrections against a reliable source. Link the source when a claim is disputed or specialized.
 - Explain where an analogy stops working. Flag examples that reward memorized phrases without checking reasoning.
-- Label deliberate mistakes in challenge exercises and include a correct resolution in the same example.
+- Label deliberate mistakes before presenting them. Show a correction on normal completion. An explicit stop ends the exercise immediately.
 
 ## Contribute in English or Roman Urdu
 
@@ -27,8 +29,8 @@ For example, a learner might say â€œPointer mein actual value hoti hai, right?â€
 ## Submit a focused change
 
 1. Work on a short-lived branch from `main`. Read [AGENTS.md](AGENTS.md) for package conventions.
-2. Update the affected documentation and roadmap items. Check links and run `git diff --check`.
-3. For behaviour changes, supply a scenario with expected outcomes and failure conditions. Once the skill exists, run it in a fresh conversation, then test a nearby case that should behave differently.
+2. Keep the installable package self-contained. Update affected docs, check relative links and run `python evals/validate.py` (Python 3.10+) and `git diff --check`. These development checks do not grade behaviour.
+3. For behaviour changes, follow the [evaluation guide](evals/README.md). Include a scenario with expected outcomes and failure conditions. Check affected cases plus activation, bilingual, privacy and stop regressions where available.
 4. Record actual observations separately from examples. Report the agent, available version details and any tests you could not run. Compare meaning and behaviour rather than exact phrasing.
 5. Review `git diff --cached` for private data. Use a focused commit such as `docs: clarify the hint sequence`. Summarize the change, evidence and limitations in your pull request.
 

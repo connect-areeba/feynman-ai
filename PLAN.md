@@ -82,7 +82,19 @@ Update this checklist with each verified milestone. Leave untested work open and
 The v0.1.0 beta may proceed with documented limitations, incomplete coverage
 and unverified secondary hosts. Full Phase 6 acceptance remains separate.
 
+- [x] Owner approved Phase 6C verification.
+
 ## Phase 7 — Release preparation
+
+### Phase 7A — Presentation and documentation review
+
+- [x] Prepare a text-first README, [installation guide](docs/installation.md), [architecture notes](docs/architecture.md) and two illustrative exchanges.
+- [x] Add contribution templates, [changelog](CHANGELOG.md) and [draft beta notes](docs/releases/v0.1.0-beta.md) for v0.1.0-beta.
+- [x] Check documented copy commands in PowerShell and Git Bash on Windows, including refusal to overwrite existing files. Native macOS and Linux checks remain pending.
+- [ ] Review design and documentation. Reserve `docs/assets/feynman-ai-banner.svg` for separate artwork. Keep the text hero until it exists.
+- [ ] Confirm Git author and committer email visibility is acceptable before public distribution.
+
+### Remaining release work
 
 - [ ] Document architecture and privacy in `docs/architecture.md` and `docs/privacy.md`. Explain host retention limits and safe export practices.
 - [ ] Update the README with tested installation and usage, a reviewed demo, compatibility, evaluation evidence and limitations.
