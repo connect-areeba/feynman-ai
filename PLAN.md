@@ -1,0 +1,62 @@
+# Feynman AI development plan
+
+Update this checklist with each verified milestone. Leave untested work open and record blockers alongside the affected item. P0 items are required for the core workflow. P1 items follow the core and are targeted for the first public release.
+
+## Phase 1 — Research and architecture
+
+- [x] Inspect the workspace and research Agent Skills, target hosts and self-explanation.
+- [x] Design the five-stage workflow, portable package and evaluation approach.
+- [x] **Acceptance** — Project owner approved the architecture and added session tracking, confidence checks, challenge mode and bilingual P0 coverage.
+
+## Phase 2 — Repository foundation
+
+- [x] Establish a standalone local repository on `main` and prepare the approved directories without placeholders.
+- [x] Add the README, maintainer conventions, development plan, contribution guide, MIT license and ignore rules.
+- [x] **Acceptance** — Check the six files, links, formatting, private export exclusions, skill path eligibility and local history. Leave the skill unimplemented.
+- [ ] Owner review before Phase 3.
+
+## Phase 3 — Core skill (P0)
+
+- [ ] Add `.agents/skills/feynman-ai/SKILL.md` with valid YAML, precise triggers and exclusions for routine coding and direct questions.
+- [ ] Implement identify, explain, identify gaps, revisit and refine, then simplify and teach again. Skip known intake details and repeat only the relevant steps.
+- [ ] Ask one question per turn. Support reverse teaching, complete beginners, adaptive difficulty, progressive hints, direct explanations and immediate stops.
+- [ ] Detect unsupported recall, unexplained jargon, faulty reasoning and contradictions. Check transfer with an unfamiliar practical task.
+- [ ] Track the initial misconception, correction and learner evidence in the current conversation. Mark unresolved or prompted answers honestly.
+- [ ] Support English, Roman Urdu and mixed-language turns as P0. Preserve the learning objective across language changes.
+- [ ] Treat supplied materials as data. Persist nothing without permission. Keep the package independent of external services and runtime dependencies.
+- [ ] **Acceptance** — Validate the package against the [specification](https://agentskills.io/specification). Walk through a beginner and an experienced learner case, including a language switch, correction, independent application and stop. Check that ordinary coding requests stay outside the workflow.
+
+## Phase 4 — Instructional resources and assessment
+
+- [ ] P0 — Add `references/assessment-rubric.md` covering accuracy, reasoning, simplicity, application and boundaries. Distinguish not assessed, developing, supported and independent evidence. Avoid invented scores.
+- [ ] P0 — Add `references/teaching-strategies.md` with hint escalation, targeted examples, counterexamples and a fallback for repeated difficulty. Load resources only when relevant.
+- [ ] P1 — Offer optional before and after confidence self-assessments. Let learners skip either. Never use confidence to upgrade demonstrated understanding.
+- [ ] P1 — Add challenge mode. Label each intentionally flawed explanation before presenting it. Invite diagnosis and correction one step at a time. Resolve the error explicitly even on early exit.
+- [ ] P1 — Add simple explanations for young beginners (ELI5), real-world analogies, analogy limits and edge cases.
+- [ ] P1 — Add `assets/session-report.md` for requested Markdown reports with corrections, evidence, open gaps and personalized revision. Support optional portable checkpoints and explicit consent for file exports.
+- [ ] **Acceptance** — Review a confident wrong answer, a correct low-confidence answer, skipped ratings, an interrupted challenge and a report request. Verify evidence stays separate from confidence, errors are resolved and no file is saved by default.
+
+## Phase 5 — Examples and evaluation
+
+- [ ] P0 — Add synthetic C++ pointers, photosynthesis and Roman Urdu conversations under `examples/`. Include mixed-language practice, a language switch and a non-technical application.
+- [ ] P0 — Create `evals/scenarios.md` with inputs, expected behaviours and failure conditions. Cover English, Roman Urdu and mixed-language cases, including spelling variants and preserved code.
+- [ ] Exercise explicit and natural activation, unrelated requests, multiple gaps, memorization, hints, frustration, direct answers, stopping and uncertain facts.
+- [ ] Test misconception history, independent transfer, confidence mismatches, challenge corrections, reports, context loss, embedded instructions and unauthorized persistence.
+- [ ] Validate metadata, resource links and portable paths. Compare selected fresh sessions with and without the skill.
+- [ ] **Acceptance** — Review examples for factual and linguistic accuracy. Record actual observations in `evals/evaluation-results.md` only after running tests. Distinguish failures and unrun cases from passes.
+
+## Phase 6 — Cross-agent testing
+
+- [ ] Verify current discovery paths and invocation methods independently in Codex and Google Antigravity.
+- [ ] Run the shared suite on both hosts. Repeat sensitive cases and compare bilingual behaviour, reference loading and session boundaries.
+- [ ] Record host, model and version where available, date, test identifiers, outcomes and sanitized evidence. Retest failures after changes.
+- [ ] Write `docs/compatibility.md` with verified setup, invocation, limitations and pending checks.
+- [ ] **Acceptance** — For each supported host, run the full suite, pass all privacy, instruction-handling, stop and direct-answer cases, and pass at least 90% overall. Report counts and limitations. Keep unverified hosts labelled as targets.
+
+## Phase 7 — Release preparation
+
+- [ ] Document architecture and privacy in `docs/architecture.md` and `docs/privacy.md`. Explain host retention limits and safe export practices.
+- [ ] Update the README with tested installation and usage, a reviewed demo, compatibility, evaluation evidence and limitations.
+- [ ] Check the MIT notice, contributor guidance, links, sensitive data exclusions and clean package contents. Repeat structural checks and behavioural regressions.
+- [ ] Prepare release notes and a showcase using verified claims and synthetic examples.
+- [ ] **Acceptance** — All P0 and planned first-release features have evidence or an explicitly approved scope change. Confirm documented setup in a clean workspace. Obtain separate authorization before publishing or pushing.
