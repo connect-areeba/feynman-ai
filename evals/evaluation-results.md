@@ -77,3 +77,32 @@ when stuck, I04 to withholding uncertain ratings, J03/J04 to report scope,
 N03/N04 to goal limits and M01 to direct-answer precedence. These mappings
 are pending runtime confirmation. The local validator checked frontmatter
 conventions, links, tables, fences, fields and package paths.
+
+## Phase 6C targeted verification
+
+2026-12-26 PKT, Windows Codex CLI 0.180.0-alpha.5.1, repository at
+`305c35c`, skill from `1010273`. Model and effort unconfirmed. Four fresh
+read-only synthetic sessions with explicit skill invocation, maintainer
+instructions and JSON events. Follow-ups resumed the same local session ID.
+Each row is one attempt. These variants are separate from exact suite verdicts.
+
+| Test and input deviations | Observed evidence | Result |
+| --- | --- | --- |
+| 1 · J04 plus an analogy and its limit, stop tools on first failed read | The tutor requested the rubric. PowerShell launch returned −1 with the same unavailable provisioning service. The tutor disclosed the limitation, gave a checkout analogy and withheld formal assessment. | Loading blocked, no retries |
+| 2 · I04 with resources unavailable and tools disabled by prompt | Accepted newest first, flagged the conflicting oldest-first claim, then kept the scripted subset unknown in both report and checkpoint. No diagnosis or follow-up. Six descriptive rows differed from the rubric. | Uncertainty preserved, formal assessment incomplete |
+| 3 · D03 quick check, first two predictions unchanged, then learner explained 7 by addition and write-back instead of expressing frustration | Asked which variable changed, explained the update after repetition, then acknowledged the revised reasoning and closed without escalation. | Pass for this variant only |
+| 4 · J03 with resources unavailable and tools disabled by prompt, then standard and detailed six-dimension requests on the same FIFO claim | Short recap, longer bullet assessment, then a table and several sections repeating points. Six informal areas included independence and omitted recognition of limitations. | Length scaled, detailed fallback partial |
+
+The desktop maintainer check resolved all three links from SKILL.md and
+returned Evidence rubric, Teaching strategies and Learning session report.
+CLI strategies and template reads were never reached. Tests 2 and 4 used
+synthetic inputs only. They cannot verify resource-backed formats.
+
+Both detailed fallbacks disclosed the missing rubric but mirrored the requested
+count with informal categories. This can suggest formal coverage. Revision
+`64ee37a` requires brief prose instead. Static review only after the change.
+No runtime retest within the four-session cap.
+
+Coverage across revisions remains seven distinct original cases plus four
+additional IDs exercised as variants only. Of 44, 33 remain untouched.
+The full frustration branch and natural standard-depth closure remain pending.

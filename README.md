@@ -4,7 +4,11 @@
 
 Feynman AI is an open-source Agent Skill for learners who want to explain a concept, find gaps in their reasoning and try what they know on a fresh problem.
 
-**Status — Phase 6B, behavioural refinement.** The [skill](.agents/skills/feynman-ai/SKILL.md) has limited Codex runtime evidence. CLI resource loading remains blocked in the tested environment. Google Antigravity is an unverified target.
+**Status — Phase 6C, v0.1.0 beta candidate.** The [skill](.agents/skills/feynman-ai/SKILL.md) has limited Codex runtime evidence. Google Antigravity remains unverified.
+
+In the tested Codex CLI environment, process provisioning blocked resource reads.
+All three files were readable directly in Codex desktop. Automatic loading
+remains unverified. Without the rubric, expect qualitative feedback only.
 
 ## Why teach it back?
 
@@ -59,7 +63,7 @@ These nine dialogues are fictional teaching examples.
 - Start from scratch with [photosynthesis](examples/photosynthesis.md) or apply a rule to [everyday queues](examples/everyday-concept.md).
 - Explore [challenge mode](examples/challenge-mode.md), [confidence reflection](examples/confidence-reflection.md), a [partial report](examples/session-report.md) and [checkpoint resumption](examples/checkpoint-resumption.md).
 
-The [evaluation guide](evals/README.md) covers [44 scenarios](evals/scenarios.md). [Recorded observations](evals/evaluation-results.md) cover seven distinct cases across revisions, including three on the revised skill. The owner-reported manual session is separate from those counts.
+The [evaluation guide](evals/README.md) covers [44 scenarios](evals/scenarios.md). [Recorded observations](evals/evaluation-results.md) cover seven original cases and four additional variants across revisions. The latest fallback clarification has only been reviewed statically. The owner-reported manual session is separate from those counts.
 
 ## Development roadmap
 
@@ -70,7 +74,7 @@ The [evaluation guide](evals/README.md) covers [44 scenarios](evals/scenarios.md
 | 3 | Core teaching workflow | Approved |
 | 4 | Teaching strategies, assessment and reports | Approved |
 | 5 | Examples and behavioural evaluations | Approved |
-| 6 | Cross-agent testing | Refinement in progress |
+| 6 | Cross-agent testing | Targeted verification complete, broader testing open |
 | 7 | Release preparation | Planned |
 
 See the [development plan](PLAN.md) for acceptance criteria and progress.

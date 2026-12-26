@@ -71,6 +71,17 @@ Update this checklist with each verified milestone. Leave untested work open and
 - [ ] Verify conditional loading in fresh teaching sessions with functioning process provisioning.
 - [ ] Run remaining regressions including conflicting evidence, repeated difficulty, retrospective scripting, report lengths and natural closure. Keep Phase 6 acceptance open.
 
+- [x] Owner approved Phase 6B implementation.
+
+### Phase 6C — Final targeted verification
+
+- [x] Record four bounded [runtime sessions](evals/evaluation-results.md) and distinguish variants, fallback and blocked loading.
+- [x] Check package layout, links, privacy exclusions, teaching consistency and structural validation. Clarify missing-rubric behaviour.
+- [ ] Retest the fallback change and verify conditional reads and formal reports on a provisioned host.
+
+The v0.1.0 beta may proceed with documented limitations, incomplete coverage
+and unverified secondary hosts. Full Phase 6 acceptance remains separate.
+
 ## Phase 7 — Release preparation
 
 - [ ] Document architecture and privacy in `docs/architecture.md` and `docs/privacy.md`. Explain host retention limits and safe export practices.
