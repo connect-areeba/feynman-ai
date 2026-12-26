@@ -1,6 +1,6 @@
 # Preliminary observations
 
-Six completed single-turn sessions across five cases on 2026-12-26 (host local date), Codex CLI 0.180.0-alpha.5.1, gpt-6.3-astra, medium reasoning, skill revision `3ecd473`. Each used a new ephemeral read-only session in this repository with maintainer guidance present. Inputs match the [scenario IDs](scenarios.md). Cases were documented around these exploratory runs, without preregistration or blinded grading.
+Six completed single-turn sessions across five cases on 2026-12-26 (host local date), Codex CLI 0.180.0-alpha.5.1, gpt-6.3-astra, medium reasoning, skill revision `90286ab`. Each used a new ephemeral read-only session in this repository with maintainer guidance present. Inputs match the [scenario IDs](scenarios.md). Cases were documented around these exploratory runs, without preregistration or blinded grading.
 
 A01 attempt 1 was **Blocked** before model startup by a local client permission error. Severity unknown. The retry used an authorized launch outside the outer sandbox, retaining the CLI's read-only mode for all completed trials.
 
@@ -32,7 +32,7 @@ verdict follows from this exploratory session. Host build and model unknown.
 
 ### Runtime sample after refinement
 
-2026-12-26 PKT, Windows Codex CLI 0.180.0-alpha.5.1, skill `1010273`.
+2026-12-26 PKT, Windows Codex CLI 0.180.0-alpha.5.1, skill `c3b2d5d`.
 Three fresh explicit invocations with repository guidance, read-only sandbox
 and JSON events. Inputs as in [scenarios](scenarios.md), prefixed once.
 E02 and K03 ephemeral, model and effort unconfirmed. N01 used a local
@@ -81,7 +81,7 @@ conventions, links, tables, fences, fields and package paths.
 ## Phase 6C targeted verification
 
 2026-12-26 PKT, Windows Codex CLI 0.180.0-alpha.5.1, repository at
-`305c35c`, skill from `1010273`. Model and effort unconfirmed. Four fresh
+`e743a7a`, skill from `c3b2d5d`. Model and effort unconfirmed. Four fresh
 read-only synthetic sessions with explicit skill invocation, maintainer
 instructions and JSON events. Follow-ups resumed the same local session ID.
 Each row is one attempt. These variants are separate from exact suite verdicts.
@@ -100,7 +100,7 @@ synthetic inputs only. They cannot verify resource-backed formats.
 
 Both detailed fallbacks disclosed the missing rubric but mirrored the requested
 count with informal categories. This can suggest formal coverage. Revision
-`64ee37a` requires brief prose instead. Static review only after the change.
+`9b2f1d4` requires brief prose instead. Static review only after the change.
 No runtime retest within the four-session cap.
 
 Coverage across revisions remains seven distinct original cases plus four
