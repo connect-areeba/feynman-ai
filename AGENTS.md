@@ -4,8 +4,8 @@ These conventions apply to repository development. Editing the project should ne
 
 ## Architecture
 
-- Keep a single portable package under `.agents/skills/feynman-ai/`. In Phase 2 this directory is intentionally empty apart from its subdirectories.
-- Put the future runtime workflow in `SKILL.md`, conditional guidance in `references/` and output templates in `assets/`. Keep package links relative and self-contained.
+- Keep a single portable package under `.agents/skills/feynman-ai/`.
+- Put the runtime workflow in `SKILL.md`, conditional guidance in `references/` and output templates in `assets/`. Keep package links relative and self-contained.
 - Keep synthetic conversations in `examples/`, evaluation scenarios and results in `evals/`, and design, privacy and compatibility notes in `docs/`.
 - Use Markdown and YAML. Require no additional runtime packages, API keys, databases or vendor-specific tools. Keep optional development checks outside the installed package.
 
@@ -23,7 +23,7 @@ Write short instructions with observable outcomes. Specify what changes after a 
 - Give beginners a short starting explanation when needed. During practice, invite an attempt before offering progressively stronger hints.
 - Require accurate feedback. Distinguish recall from reasoning through a fresh application. Connect each corrected misconception to evidence from the learner.
 - Keep optional confidence ratings separate from evidence of understanding. Never infer mastery from fluency or confidence.
-- In challenge mode, label deliberate errors before showing them. Require a clear correction even when the learner ends the exercise early. Close with the correction and no further prompt.
+- In challenge mode, label deliberate errors before showing them. Require opt-in and a clear correction during normal resolution. An explicit stop ends the exercise immediately without correction or another prompt. Avoid deliberate errors in high-stakes settings.
 - Treat English, Roman Urdu and mixed-language behaviour as P0. Check meaning and preserve code syntax.
 
 ## Privacy
