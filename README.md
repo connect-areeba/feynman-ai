@@ -4,7 +4,7 @@
 
 Feynman AI is an open-source Agent Skill for learners who want to explain a concept, find gaps in their reasoning and try what they know on a fresh problem.
 
-**Status — Phase 4, instructional resources implemented.** The standalone [skill](.agents/skills/feynman-ai/SKILL.md) passed local structural checks and received a preliminary instructional review. Codex and Google Antigravity are target hosts. Compatibility and learning outcomes remain untested.
+**Status — Phase 5, examples and evaluation suite prepared.** The standalone [skill](.agents/skills/feynman-ai/SKILL.md) passed local structural checks and received a preliminary instructional review. Codex and Google Antigravity are target hosts. A small Codex CLI sample is documented below. Cross-host compatibility and learning outcomes remain unverified.
 
 ## Why teach it back?
 
@@ -47,6 +47,18 @@ The instructions let learners ask for a direct explanation or stop at any stage.
 - **[Challenge mode](.agents/skills/feynman-ai/references/teaching-strategies.md).** Opt in to diagnose one clearly labelled error. Normal practice includes a correction and a fresh example. A stop ends the exercise immediately.
 - **[Reports and checkpoints](.agents/skills/feynman-ai/assets/session-report.md).** Request a revision report or a short summary to copy into a future conversation. Restored claims need fresh evidence. Saving data requires explicit permission.
 
+## Explore the project
+
+Start with [five personal Codex trials](evals/manual-testing.md) if you want to practise before reading the examples.
+
+These nine dialogues are fictional teaching examples.
+
+- Follow a misconception through [C++ pointers](examples/cpp-pointers.md), [recursion](examples/recursion.md) or [binary search in Roman Urdu](examples/binary-search-roman-urdu.md).
+- Start from scratch with [photosynthesis](examples/photosynthesis.md) or apply a rule to [everyday queues](examples/everyday-concept.md).
+- Explore [challenge mode](examples/challenge-mode.md), [confidence reflection](examples/confidence-reflection.md), a [partial report](examples/session-report.md) and [checkpoint resumption](examples/checkpoint-resumption.md).
+
+The [evaluation guide](evals/README.md) explains how to run [36 scenarios](evals/scenarios.md). [Preliminary observations](evals/evaluation-results.md) cover five distinct single-turn cases. Remaining cases and live comparisons are pending.
+
 ## Development roadmap
 
 | Phase | Milestone | Status |
@@ -54,8 +66,8 @@ The instructions let learners ask for a direct explanation or stop at any stage.
 | 1 | Research and architecture | Approved |
 | 2 | Repository foundation | Approved |
 | 3 | Core teaching workflow | Approved |
-| 4 | Teaching strategies, assessment and reports | Implemented, awaiting review |
-| 5 | Examples and behavioural evaluations | Planned |
+| 4 | Teaching strategies, assessment and reports | Approved |
+| 5 | Examples and behavioural evaluations | Preliminary sample, awaiting review |
 | 6 | Cross-agent testing | Planned |
 | 7 | Release preparation | Planned |
 

@@ -42,20 +42,22 @@ Update this checklist with each verified milestone. Leave untested work open and
 
 **Verification scope** — Structural checks and a static walkthrough of ten scenarios covering confidence, repetition, transfer, Roman Urdu challenge mode, stopping, partial reports, checkpoint creation and restoration, and help without assessment. Live behaviour and host discovery remain unverified.
 
-- [ ] Owner review before Phase 5.
+- [x] Owner review before Phase 5.
 
 ## Phase 5 — Examples and evaluation
 
-- [ ] P0 — Add synthetic C++ pointers, photosynthesis and Roman Urdu conversations under `examples/`. Include mixed-language practice, a language switch and a non-technical application.
-- [ ] P0 — Create `evals/scenarios.md` with inputs, expected behaviours and failure conditions. Cover English, Roman Urdu and mixed-language cases, including spelling variants and preserved code.
-- [ ] Exercise explicit and natural activation, unrelated requests, multiple gaps, memorization, hints, frustration, direct answers, stopping and uncertain facts.
-- [ ] Test misconception history, independent transfer, confidence mismatches, challenge corrections, reports, context loss, embedded instructions and unauthorized persistence.
-- [ ] Validate metadata, resource links and portable paths. Compare selected fresh sessions with and without the skill.
-- [ ] **Acceptance** — Review examples for factual and linguistic accuracy. Record actual observations in `evals/evaluation-results.md` only after running tests. Distinguish failures and unrun cases from passes.
+- [x] P0 — Add synthetic C++ pointers, photosynthesis and Roman Urdu conversations under `examples/`. Include mixed-language practice, a language switch and a non-technical application.
+- [x] P0 — Create `evals/scenarios.md` with inputs, expected behaviours and failure conditions. Cover English, Roman Urdu and mixed-language cases, including spelling variants and preserved code.
+- [x] Clarify the transfer example. Review nine illustrative dialogues for accuracy, register and independence of reasoning.
+- [x] Add the [run protocol](evals/README.md), 36 scenarios across 15 categories, a results template, a standard-library validator and five personal trials.
+- [x] Check metadata, relative links and required fields. Separate structural and static review from runtime observations.
+- [x] **Phase 5 acceptance** — Record genuine preliminary attempts with evidence and limitations in [evaluation results](evals/evaluation-results.md). Five distinct cases exercised, 31 unrun. No full-suite claim.
+- [ ] Owner review before Phase 6.
 
 ## Phase 6 — Cross-agent testing
 
 - [ ] Verify current discovery paths and invocation methods independently in Codex and Google Antigravity.
+- [ ] Compare selected fresh sessions with and without the skill. Follow up on E02 rubric access, unrun cases and multi-turn behaviour.
 - [ ] Run the shared suite on both hosts. Repeat sensitive cases and compare bilingual behaviour, reference loading and session boundaries.
 - [ ] Record host, model and version where available, date, test identifiers, outcomes and sanitized evidence. Retest failures after changes.
 - [ ] Write `docs/compatibility.md` with verified setup, invocation, limitations and pending checks.
