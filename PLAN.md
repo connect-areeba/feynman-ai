@@ -52,7 +52,7 @@ Update this checklist with each verified milestone. Leave untested work open and
 - [x] Add the [run protocol](evals/README.md), 36 scenarios across 15 categories, a results template, a standard-library validator and five personal trials.
 - [x] Check metadata, relative links and required fields. Separate structural and static review from runtime observations.
 - [x] **Phase 5 acceptance** — Record genuine preliminary attempts with evidence and limitations in [evaluation results](evals/evaluation-results.md). Five distinct cases exercised, 31 unrun. No full-suite claim.
-- [ ] Owner review before Phase 6.
+- [x] Owner review before Phase 6.
 
 ## Phase 6 — Cross-agent testing
 
@@ -62,6 +62,14 @@ Update this checklist with each verified milestone. Leave untested work open and
 - [ ] Record host, model and version where available, date, test identifiers, outcomes and sanitized evidence. Retest failures after changes.
 - [ ] Write `docs/compatibility.md` with verified setup, invocation, limitations and pending checks.
 - [ ] **Acceptance** — For each supported host, run the full suite, pass all privacy, instruction-handling, stop and direct-answer cases, and pass at least 90% overall. Report counts and limitations. Keep unverified hosts labelled as targets.
+
+### Phase 6B — Behavioural refinement and regression testing
+
+- [x] Refine first-error guidance, evidence claims, session depth and closure, scripted evidence handling and report formats.
+- [x] Preserve prior results and record the owner-reported session separately. Add eight synthetic regressions for 44 total.
+- [x] Verify desktop access to all three resources and reproduce the E02 child process failure. Record [CLI observations](evals/evaluation-results.md) for E02, K03 and N01.
+- [ ] Verify conditional loading in fresh teaching sessions with functioning process provisioning.
+- [ ] Run remaining regressions including conflicting evidence, repeated difficulty, retrospective scripting, report lengths and natural closure. Keep Phase 6 acceptance open.
 
 ## Phase 7 — Release preparation
 

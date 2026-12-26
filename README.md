@@ -4,7 +4,7 @@
 
 Feynman AI is an open-source Agent Skill for learners who want to explain a concept, find gaps in their reasoning and try what they know on a fresh problem.
 
-**Status — Phase 5, examples and evaluation suite prepared.** The standalone [skill](.agents/skills/feynman-ai/SKILL.md) passed local structural checks and received a preliminary instructional review. Codex and Google Antigravity are target hosts. A small Codex CLI sample is documented below. Cross-host compatibility and learning outcomes remain unverified.
+**Status — Phase 6B, behavioural refinement.** The [skill](.agents/skills/feynman-ai/SKILL.md) has limited Codex runtime evidence. CLI resource loading remains blocked in the tested environment. Google Antigravity is an unverified target.
 
 ## Why teach it back?
 
@@ -34,18 +34,20 @@ flowchart TD
 
 The instructions let learners ask for a direct explanation or stop at any stage.
 
+Choose a quick check for one claim, standard practice (the default) for one mechanism and a fresh application, or a deep dive for a wider goal. After an initial mistake, expect a targeted hint when useful. Further exercises are optional once the goal is met.
+
 ## Core instructions
 
 - **English and Roman Urdu from the start.** Learners can mix languages while keeping technical terms and code intact.
 - **Guided practice.** One question at a time, beginner introductions, progressive hints, simple analogies and adaptive difficulty for technical and everyday topics.
-- **Misconception tracking.** Connect an initial belief to its correction and a later example that shows what changed.
+- **Misconception tracking.** Revisit conflicting evidence. Scripted or assisted answers can illustrate a result while leaving independent understanding uncertain.
 
 ## Optional learning tools
 
 - **[Evidence rubric](.agents/skills/feynman-ai/references/assessment-rubric.md).** Review six dimensions separately using specific learner responses, without a combined score.
 - **Confidence reflection.** Compare before and after self-assessments separately from evidence of understanding.
 - **[Challenge mode](.agents/skills/feynman-ai/references/teaching-strategies.md).** Opt in to diagnose one clearly labelled error. Normal practice includes a correction and a fresh example. A stop ends the exercise immediately.
-- **[Reports and checkpoints](.agents/skills/feynman-ai/assets/session-report.md).** Request a revision report or a short summary to copy into a future conversation. Restored claims need fresh evidence. Saving data requires explicit permission.
+- **[Reports and checkpoints](.agents/skills/feynman-ai/assets/session-report.md).** Choose a quick summary, concise standard assessment (default) or detailed assessment. Portable checkpoints preserve evidence limits. Restored claims need fresh evidence. Saving data requires explicit permission.
 
 ## Explore the project
 
@@ -57,7 +59,7 @@ These nine dialogues are fictional teaching examples.
 - Start from scratch with [photosynthesis](examples/photosynthesis.md) or apply a rule to [everyday queues](examples/everyday-concept.md).
 - Explore [challenge mode](examples/challenge-mode.md), [confidence reflection](examples/confidence-reflection.md), a [partial report](examples/session-report.md) and [checkpoint resumption](examples/checkpoint-resumption.md).
 
-The [evaluation guide](evals/README.md) explains how to run [36 scenarios](evals/scenarios.md). [Preliminary observations](evals/evaluation-results.md) cover five distinct single-turn cases. Remaining cases and live comparisons are pending.
+The [evaluation guide](evals/README.md) covers [44 scenarios](evals/scenarios.md). [Recorded observations](evals/evaluation-results.md) cover seven distinct cases across revisions, including three on the revised skill. The owner-reported manual session is separate from those counts.
 
 ## Development roadmap
 
@@ -67,8 +69,8 @@ The [evaluation guide](evals/README.md) explains how to run [36 scenarios](evals
 | 2 | Repository foundation | Approved |
 | 3 | Core teaching workflow | Approved |
 | 4 | Teaching strategies, assessment and reports | Approved |
-| 5 | Examples and behavioural evaluations | Preliminary sample, awaiting review |
-| 6 | Cross-agent testing | Planned |
+| 5 | Examples and behavioural evaluations | Approved |
+| 6 | Cross-agent testing | Refinement in progress |
 | 7 | Release preparation | Planned |
 
 See the [development plan](PLAN.md) for acceptance criteria and progress.
