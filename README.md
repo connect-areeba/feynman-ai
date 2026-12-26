@@ -1,12 +1,10 @@
-# Feynman AI
+<img src="docs/assets/feynman-ai-banner.png" width="100%" alt="Feynman AI — Learn by teaching. A waving pixel-art computer in green on black.">
 
-**Learn by teaching.**
+[![Stage: beta candidate](https://img.shields.io/badge/stage-beta_candidate-65F521?style=flat-square&labelColor=080E08)](docs/releases/v0.1.0-beta.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-65F521?style=flat-square&labelColor=080E08)](LICENSE)
+![Practice in English and Roman Urdu](https://img.shields.io/badge/practice-English_%2B_Roman_Urdu-65F521?style=flat-square&labelColor=080E08)
 
-*Can you explain what you think you know?*
-
-![Stage](https://img.shields.io/badge/stage-beta_candidate-8250df)
-![License](https://img.shields.io/badge/license-MIT-18794e)
-![Languages](https://img.shields.io/badge/practice-English_%2B_Roman_Urdu-0969da)
+`>` **Can you explain what you think you know?**
 
 Feynman AI is an Agent Skill that checks the reasoning behind your answers.
 Explain a concept in your own words, get one focused question at a time and

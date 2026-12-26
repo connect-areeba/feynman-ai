@@ -91,8 +91,13 @@ and unverified secondary hosts. Full Phase 6 acceptance remains separate.
 - [x] Prepare a text-first README, [installation guide](docs/installation.md), [architecture notes](docs/architecture.md) and two illustrative exchanges.
 - [x] Add contribution templates, [changelog](CHANGELOG.md) and [draft beta notes](docs/releases/v0.1.0-beta.md) for v0.1.0-beta.
 - [x] Check documented copy commands in PowerShell and Git Bash on Windows, including refusal to overwrite existing files. Native macOS and Linux checks remain pending.
-- [ ] Review design and documentation. Reserve `docs/assets/feynman-ai-banner.svg` for separate artwork. Keep the text hero until it exists.
+- [ ] Complete final documentation review.
 - [ ] Confirm Git author and committer email visibility is acceptable before public distribution.
+
+### Phase 7B — Visual branding
+
+- [x] Integrate the approved [PNG banner](docs/assets/feynman-ai-banner.png) at full width with alt text, matching badges and a terminal prompt. Remove duplicated hero text.
+- [x] Verify the original SHA-256 digest and 1774 × 887 dimensions. Keep the technical sections unchanged.
 
 ### Remaining release work
 
