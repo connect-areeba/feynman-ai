@@ -1,0 +1,31 @@
+# Local environment and credentials
+.env
+.env.*
+*.env
+secrets/
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating system and editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+*.log
+/tmp/
+
+# Private learning data. Keep public examples and evaluations synthetic.
+/sessions/
+/checkpoints/
+/reports/
+/private-exports/
+*.session.md
+*.checkpoint.md
+*.session-report.md
