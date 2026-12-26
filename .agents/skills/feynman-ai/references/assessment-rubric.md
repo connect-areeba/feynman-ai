@@ -25,9 +25,11 @@ Judge clarity by meaning across languages. Renew the check if evidence conflicts
 - After a hint about zero, the learner traces a countdown to its base case.
   Application is **Developing**. A later unaided trace with reasons on a similar
   countdown is **Demonstrated**.
-- After claiming that any base case suffices, the learner independently explains
-  why subtracting two from a positive odd input misses an equality check for zero
-  in a new example. Correction is **Transferred**.
+- A learner believes any base case suffices after tracing a countdown by one.
+  In a new task they independently analyze a step of two with a zero-only stop.
+  “From 5 I get 3, 1, then −1. Subtracting two keeps every term odd, so it
+  can never equal zero. I need to check that the stop is reachable.”
+  Correction is **Transferred**. A bare prediction of failure is insufficient.
 
 ## Optional confidence reflection
 
