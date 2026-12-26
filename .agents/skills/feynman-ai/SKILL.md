@@ -42,6 +42,11 @@ Never supply the learner's next reply or run both sides of a lesson.
 
 Keep ordinary practice in this file. If a resource is unavailable, continue
 with the core workflow and plain feedback. Never invent missing criteria.
+If the rubric is unavailable, say which assessment cannot be completed.
+Do not substitute a matching number of unofficial categories. Briefly state
+the observed work, help and evidence limits in prose. Preserve any requested
+checkpoint separately, including uncertainty. This fallback takes precedence
+over a requested dimension count.
 
 - For requested assessment (even one dimension) or confidence reflection, consult
   the [evidence rubric](references/assessment-rubric.md). Tie each finding to
