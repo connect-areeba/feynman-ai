@@ -4,7 +4,7 @@
 
 Feynman AI is an open-source Agent Skill for learners who want to explain a concept, find gaps in their reasoning and try what they know on a fresh problem.
 
-**Status — Phase 3, core instructions implemented.** The standalone [skill](.agents/skills/feynman-ai/SKILL.md) passed local structural checks and received a preliminary instructional review. Codex and Google Antigravity are target hosts. Compatibility and learning outcomes remain untested.
+**Status — Phase 4, instructional resources implemented.** The standalone [skill](.agents/skills/feynman-ai/SKILL.md) passed local structural checks and received a preliminary instructional review. Codex and Google Antigravity are target hosts. Compatibility and learning outcomes remain untested.
 
 ## Why teach it back?
 
@@ -40,11 +40,12 @@ The instructions let learners ask for a direct explanation or stop at any stage.
 - **Guided practice.** One question at a time, beginner introductions, progressive hints, simple analogies and adaptive difficulty for technical and everyday topics.
 - **Misconception tracking.** Connect an initial belief to its correction and a later example that shows what changed.
 
-## Planned features
+## Optional learning tools
 
-- **Optional confidence checks.** Compare before and after self-assessments separately from evidence of understanding.
-- **Challenge mode.** Ask learners to repair a clearly labelled flawed explanation, then explicitly resolve the error.
-- **Reports and checkpoints.** Extend in-chat summaries with structured Markdown reports and optional checkpoints. Saving data requires explicit permission.
+- **[Evidence rubric](.agents/skills/feynman-ai/references/assessment-rubric.md).** Review six dimensions separately using specific learner responses, without a combined score.
+- **Confidence reflection.** Compare before and after self-assessments separately from evidence of understanding.
+- **[Challenge mode](.agents/skills/feynman-ai/references/teaching-strategies.md).** Opt in to diagnose one clearly labelled error. Normal practice includes a correction and a fresh example. A stop ends the exercise immediately.
+- **[Reports and checkpoints](.agents/skills/feynman-ai/assets/session-report.md).** Request a revision report or a short summary to copy into a future conversation. Restored claims need fresh evidence. Saving data requires explicit permission.
 
 ## Development roadmap
 
@@ -52,8 +53,8 @@ The instructions let learners ask for a direct explanation or stop at any stage.
 | --- | --- | --- |
 | 1 | Research and architecture | Approved |
 | 2 | Repository foundation | Approved |
-| 3 | Core teaching workflow | Implemented, awaiting review |
-| 4 | Teaching strategies, assessment and reports | Planned |
+| 3 | Core teaching workflow | Approved |
+| 4 | Teaching strategies, assessment and reports | Implemented, awaiting review |
 | 5 | Examples and behavioural evaluations | Planned |
 | 6 | Cross-agent testing | Planned |
 | 7 | Release preparation | Planned |

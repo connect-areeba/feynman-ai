@@ -28,17 +28,21 @@ Update this checklist with each verified milestone. Leave untested work open and
 
 **Verification scope** — Local YAML, structure and link checks plus a static review and simulated walkthroughs for pointers, recursion, beginner photosynthesis, Roman Urdu binary search, an advanced explanation, direct answers, stopping and debugging. No live host evaluations were run. Discovery, bilingual behaviour, privacy and stop regressions remain pending in Phases 5 and 6.
 
-- [ ] Owner review before Phase 4.
+- [x] Owner review before Phase 4.
 
 ## Phase 4 — Instructional resources and assessment
 
-- [ ] P0 — Add `references/assessment-rubric.md` covering accuracy, reasoning, simplicity, application and boundaries. Distinguish not assessed, developing, supported and independent evidence. Avoid invented scores.
-- [ ] P0 — Add `references/teaching-strategies.md` with hint escalation, targeted examples, counterexamples and a fallback for repeated difficulty. Load resources only when relevant.
-- [ ] P1 — Offer optional before and after confidence self-assessments. Let learners skip either. Never use confidence to upgrade demonstrated understanding.
-- [ ] P1 — Add challenge mode. Label each intentionally flawed explanation before presenting it. Invite diagnosis and correction one step at a time. Resolve the error explicitly even on early exit.
-- [ ] P1 — Add simple explanations for young beginners (ELI5), real-world analogies, analogy limits and edge cases.
-- [ ] P1 — Add `assets/session-report.md` for requested Markdown reports with corrections, evidence, open gaps and personalized revision. Support optional portable checkpoints and explicit consent for file exports.
-- [ ] **Acceptance** — Review a confident wrong answer, a correct low-confidence answer, skipped ratings, an interrupted challenge and a report request. Verify evidence stays separate from confidence, errors are resolved and no file is saved by default.
+- [x] P0 — Add `references/assessment-rubric.md` covering accuracy, reasoning, clarity, application, limitations and misconception correction. Define Not assessed, Emerging, Developing, Demonstrated and Transferred for each. Avoid invented scores.
+- [x] P0 — Add `references/teaching-strategies.md` with hint escalation, targeted examples, counterexamples and a fallback for repeated difficulty. Load resources only when relevant.
+- [x] P1 — Offer optional before and after confidence self-assessments. Let learners skip either. Never use confidence to upgrade demonstrated understanding.
+- [x] P1 — Add challenge mode. Label each intentionally flawed explanation before presenting it. Invite diagnosis and correction one step at a time. Require opt-in, avoid high-stakes examples and correct the error during normal resolution. Stop immediately on explicit request.
+- [x] P1 — Add simple explanations for young beginners (ELI5), real-world analogies, analogy limits and edge cases.
+- [x] P1 — Add `assets/session-report.md` for requested Markdown reports with corrections, evidence, open gaps and personalized revision. Support optional portable checkpoints and explicit consent for file exports.
+- [x] **Acceptance** — Review a confident wrong answer, a correct low-confidence answer, skipped ratings, an interrupted challenge and a report request. Verify evidence stays separate from confidence, normal resolution corrects errors, stopping takes priority and exports default to chat.
+
+**Verification scope** — Structural checks and a static walkthrough of ten scenarios covering confidence, repetition, transfer, Roman Urdu challenge mode, stopping, partial reports, checkpoint creation and restoration, and help without assessment. Live behaviour and host discovery remain unverified.
+
+- [ ] Owner review before Phase 5.
 
 ## Phase 5 — Examples and evaluation
 
