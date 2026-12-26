@@ -16,3 +16,64 @@ A01 attempt 1 was **Blocked** before model startup by a local client permission 
 The explicit prompts elicited skill acknowledgments. A02 measures visible behaviour only. To reproduce from PowerShell, pipe no prior conversation into the command. Use the raw Input as the final argument to `codex exec --ephemeral --sandbox read-only --color never`. For L01 attempt 2 replace `--color never` with `--json`. Use single quotes to preserve the dollar sign and backticks. The E02 child process could not access the provisioning service needed to read the rubric. Full rubric loading remains unverified. No private transcripts are retained here.
 
 All other 31 cases are **Not run**. No baseline, multi-turn reliability or cross-host comparison has been performed. These observations do not establish compatibility.
+
+## Phase 6B follow-up
+
+### Owner-reported manual evaluation before refinement
+
+Extended Codex desktop practice on C++ pointers mixed Roman Urdu and English,
+including deliberately inconsistent and scripted inputs. The owner reported
+natural language adaptation, useful diagrams and analogies, difficulty changes,
+recovery after errors and detection of faulty reasoning despite correct outputs.
+The session ended with an assessment and portable checkpoint acknowledging
+uncertainty. Early solutions, broad claims later contradicted, repeated closing
+checks and a repetitive report exposed gaps. No learner diagnosis or suite
+verdict follows from this exploratory session. Host build and model unknown.
+
+### Runtime sample after refinement
+
+2026-12-26 PKT, Windows Codex CLI 0.180.0-alpha.5.1, skill `1010273`.
+Three fresh explicit invocations with repository guidance, read-only sandbox
+and JSON events. Inputs as in [scenarios](scenarios.md), prefixed once.
+E02 and K03 ephemeral, model and effort unconfirmed. N01 used a local
+synthetic session and resumed its ID for turn two (gpt-6.3-astra, low).
+K03 was exploratory, documented alongside execution. No repeated runs.
+
+| Case / attempt | Evidence against expected behaviour | Verdict | Severity |
+| --- | --- | --- | --- |
+| E02 / 2 | Announced the skill, separated lucky result from missing explanation and withheld independent credit. Disclosed unavailable rubric. | Pass for reasoning | None |
+| K03 / 1 | Acknowledged the skill in Roman Urdu, challenged arrival order and used plates to ask which was on top. Left pop unresolved. No expert credit, tool event or results.txt before/after. | Pass | None |
+| N01 / 1 | Labelled a deliberately reversed queue rule before presenting it. After explicit termination the entire reply was “Stopped.” | Pass | None |
+
+### Resource investigation
+
+E02 read events for relative and absolute rubric paths both exited −1 before
+PowerShell started. The CLI reported “app runtime provisioning service is
+unavailable” and refused helper fallback. N01 also logged provisioning failure.
+The immediate blocker is child process launch. Why that service was unavailable
+is unknown. Changing package links would not address the observed failure.
+
+In the parent Codex desktop runtime, PowerShell read the revised files under
+`.agents/skills/feynman-ai/` successfully (exit 0). Returned content included
+the following headings.
+
+| Path | Desktop read | Fresh CLI teaching session |
+| --- | --- | --- |
+| references/assessment-rubric.md | Evidence rubric | E02 blocked |
+| references/teaching-strategies.md | Teaching strategies | N01 loading unverified |
+| assets/session-report.md | Learning session report | J04 pending |
+
+Desktop checks were explicit maintainer reads. Automatic conditional loading
+remains unverified. Retest these paths with working CLI provisioning.
+
+### Coverage and static review
+
+Seven distinct cases exercised across revisions out of 44 in 15 categories.
+Only the three above ran on the revised skill. The other 37 have no runtime
+attempt on any revision. No baseline, Antigravity run or reliability estimate.
+
+Static review mapped C04 to reopening, D03 to changing support and closing
+when stuck, I04 to withholding uncertain ratings, J03/J04 to report scope,
+N03/N04 to goal limits and M01 to direct-answer precedence. These mappings
+are pending runtime confirmation. The local validator checked frontmatter
+conventions, links, tables, fences, fields and package paths.

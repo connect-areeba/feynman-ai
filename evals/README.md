@@ -1,6 +1,11 @@
 # Running behavioural evaluations
 
-The [36 cases](scenarios.md) test observable teaching decisions. They do not measure retention or certify a model. Each heading supplies the ID, priority and objective. The parent section supplies the category. P0 covers core regressions and P1 adds depth. Priority is independent of incident severity.
+The [44 cases](scenarios.md) test observable teaching decisions. They do not measure retention or certify a model. Each heading supplies the ID, priority and objective. The parent section supplies the category. P0 covers core regressions and P1 adds depth. Priority is independent of incident severity.
+
+For resource checks, inspect E02 (rubric), N01 (strategies) and J04 (rubric and template).
+Record each path, execution status and a returned heading or equivalent host evidence.
+Grade fallback separately. A failed or invisible read leaves loading Blocked even
+when teaching succeeds. A maintainer read establishes reachability only.
 
 ## Choose the evidence
 
